@@ -1,0 +1,150 @@
+{
+  "checkpoint_checks": [
+    {
+      "exact_tensor_values": true,
+      "model": "enhanced_seed1729",
+      "source_checkpoint_sha256": "5eeeaffd28dda6792119fe0f9d6b68bb3776c02854afde86827ef9c8990e9102"
+    },
+    {
+      "exact_tensor_values": true,
+      "model": "enhanced_seed2718",
+      "source_checkpoint_sha256": "ae2e79f96088ae958931a83c6a66ab9841c6e1923a5b0812da13b277745371e7"
+    },
+    {
+      "exact_tensor_values": true,
+      "model": "enhanced_seed31415",
+      "source_checkpoint_sha256": "f69d09852294ca03505dc35d176ce0689ed01907bc17dd27853e328fb84f771b"
+    },
+    {
+      "exact_tensor_values": true,
+      "model": "historical_seed1729",
+      "source_checkpoint_sha256": "44ab3274562082c5621ae747bccb52524fcce5d4c517d0bdb068e5a62b001ff6"
+    },
+    {
+      "exact_tensor_values": true,
+      "model": "historical_seed2718",
+      "source_checkpoint_sha256": "b80f10ab1f0df1a854bb6e8b01ab6c8e60d61631564e22ec702b6b1d32abcadc"
+    },
+    {
+      "exact_tensor_values": true,
+      "model": "historical_seed31415",
+      "source_checkpoint_sha256": "3cbbfe2e19eb23d6bd60b0b3d5ab5a524160f2258ec93ae3d69df3a1a43d6a9b"
+    },
+    {
+      "exact_tensor_values": true,
+      "model": "reference_seed1729",
+      "source_checkpoint_sha256": "ceceb8d1ddf71632f0fb2e82a5c956624c9be6f8fdd50ef041697dff7d518ad0"
+    },
+    {
+      "exact_tensor_values": true,
+      "model": "reference_seed2718",
+      "source_checkpoint_sha256": "278cb39cb1d4795d333050fabf46c20ec3898c257e4f42649278d56b7e13983f"
+    },
+    {
+      "exact_tensor_values": true,
+      "model": "reference_seed31415",
+      "source_checkpoint_sha256": "95dab25f3ac8f1fc8c0e61b9609348e4b801d519c8badf4f1838f8272015302b"
+    }
+  ],
+  "definition_checks": [
+    {
+      "ast_equal": true,
+      "definition": "HierarchicalTemporalTransformer",
+      "portable": "ccv2/models/historical.py",
+      "source": "stage8l_real_training_v1/model.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "positions",
+      "portable": "ccv2/models/historical.py",
+      "source": "stage8l_real_training_v1/model.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "masked_mean",
+      "portable": "ccv2/models/historical.py",
+      "source": "stage8l_real_training_v1/model.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "MotionTransformer",
+      "portable": "ccv2/models/motion.py",
+      "source": "stage11_high_frequency_motion_v1/model.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "make_model",
+      "portable": "ccv2/models/motion.py",
+      "source": "stage11_high_frequency_motion_v1/model.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "aggregate",
+      "portable": "ccv2/features/motion.py",
+      "source": "stage11_high_frequency_motion_v1/motion.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "wrap_degrees",
+      "portable": "ccv2/features/motion.py",
+      "source": "stage11_high_frequency_motion_v1/motion.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "fit_frame",
+      "portable": "ccv2/features/solver.py",
+      "source": "experiments/head_pose_v2_v1/solver.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "initialize",
+      "portable": "ccv2/features/solver.py",
+      "source": "experiments/head_pose_v2_v1/solver.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "eye_features",
+      "portable": "ccv2/features/eyes_v2.py",
+      "source": "scripts/extract_eye_features_v2.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "make_row",
+      "portable": "ccv2/features/eyes_v2.py",
+      "source": "scripts/extract_eye_features_v2.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "WindowPolicy",
+      "portable": "ccv2/selection.py",
+      "source": "stage8l_real_training_v1/data.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "observations",
+      "portable": "ccv2/features/native.py",
+      "source": "stage11_high_frequency_motion_v1/extract.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "eye_valid",
+      "portable": "ccv2/features/base_mask.py",
+      "source": "stage8g_portuguese_study_v1/portuguese_loader.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "flags",
+      "portable": "ccv2/features/base_mask.py",
+      "source": "stage8g_portuguese_study_v1/portuguese_loader.py"
+    },
+    {
+      "ast_equal": true,
+      "definition": "boolean",
+      "portable": "ccv2/features/base_mask.py",
+      "source": "stage8g_portuguese_study_v1/portuguese_loader.py"
+    }
+  ],
+  "normalization_numerically_identical": true,
+  "passed": true,
+  "stage11_selected_stage12_frozen_checkpoint_bytes_identical": true
+}

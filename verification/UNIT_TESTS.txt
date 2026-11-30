@@ -1,0 +1,10 @@
+test_all_registered_checkpoint_loads (test_inference.Contracts.test_all_registered_checkpoint_loads) ... ok
+test_frozen_feature_order_normalization_and_missingness (test_inference.Contracts.test_frozen_feature_order_normalization_and_missingness) ... ok
+test_hash_policy_parity_and_abstention (test_inference.Contracts.test_hash_policy_parity_and_abstention) ... ok
+test_historical_base_iris_masks (test_inference.Contracts.test_historical_base_iris_masks) ... ok
+test_model_dimensions_prefix_and_abstention (test_inference.Contracts.test_model_dimensions_prefix_and_abstention) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.237s
+
+OK

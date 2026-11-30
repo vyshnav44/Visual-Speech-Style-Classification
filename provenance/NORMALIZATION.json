@@ -1,0 +1,12 @@
+{
+  "motion_normalizer.json": {
+    "policy": "Numerical-only runtime export; fit identities and feature hashes withheld in original private assets.",
+    "sha256": "6e534a8a1f9e0ce715f0b9590236343986406e1ea298a6b31f4d81a38076c505",
+    "source": "stage12_frozen_evaluation_v1/frozen/motion_normalizer.json"
+  },
+  "original_normalizer.json": {
+    "policy": "Numerical-only runtime export; fit identities and feature hashes withheld in original private assets.",
+    "sha256": "a8f9d48779a67c724a844e1e7a3621a74d8911b634a2e68df9990cd2ced3a619",
+    "source": "stage12_frozen_evaluation_v1/frozen/original_normalizer.json"
+  }
+}

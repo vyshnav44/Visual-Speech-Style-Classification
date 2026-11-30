@@ -1,0 +1,55 @@
+{
+  "existing_video_extraction_seconds": 20.56,
+  "scope": "One existing Portuguese held-out video, fixed keys and preprocessing; no scientific comparison",
+  "checks": [
+    {
+      "check": "selected_windows_match_archived",
+      "passed": true
+    },
+    {
+      "check": "archived_values",
+      "passed": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "archived_validity",
+      "passed": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "archived_support",
+      "passed": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "archived_motion_values",
+      "passed": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "archived_motion_validity",
+      "passed": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "reference_video_probability_replay",
+      "passed": true,
+      "probability_absolute_difference": 0.0,
+      "label_match": true
+    },
+    {
+      "check": "enhanced_video_probability_replay",
+      "passed": true,
+      "probability_absolute_difference": 0.0,
+      "label_match": true
+    },
+    {
+      "check": "synthetic_black_video_abstains_without_prediction",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "cli_successful": true,
+  "cli_probability": 0.24399231374263763,
+  "runtime_note": "A missing libGLESv2.so.2 was supplied only in temporary storage for the smoke test. Dependencies are documented in INSTALLATION.md."
+}

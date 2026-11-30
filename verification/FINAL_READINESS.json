@@ -1,0 +1,42 @@
+{
+  "available_model_seeds": [
+    1729,
+    2718,
+    31415
+  ],
+  "checks": {
+    "all_nine_transformer_checkpoints_load": true,
+    "archived_historical_probabilities": 3,
+    "archived_matched_probabilities": 12,
+    "exact_original_feature_tensors": true,
+    "exact_portuguese_video_features_and_seed1729_probabilities": true,
+    "public_content_audit": "PUBLIC_AUDIT.json",
+    "source_preservation": "PRESERVATION.json",
+    "synthetic_no_face_abstention": true,
+    "unit_tests": 5
+  },
+  "demo_family": "enhanced",
+  "demo_seed": 1729,
+  "limits": [
+    "Full historical retraining intentionally not run",
+    "One Portuguese full video replay; Hindi frozen-feature replay, not full Hindi video replay",
+    "Only recorded local environments qualified",
+    "No public model download endpoint exists"
+  ],
+  "local_preparation_complete": true,
+  "public_release_authorized": false,
+  "pushed": false,
+  "remaining_blockers": [
+    "Owner/institution code license and publication approval",
+    "Confirm trained-model/normalizer/task transfer terms and permitted recipients",
+    "Configure approved private runtime delivery location",
+    "Qualify target deployment host and new consented webcam acquisition"
+  ],
+  "remote_created": false,
+  "required_external_runtime_assets": 13,
+  "sharing_changed": false,
+  "source_models": "Historical Transformer, pooled visual GRU, Stage11 matched reference and enhanced Transformer, Stage10 temporal experiments, Stage12 frozen evaluation",
+  "threshold": 0.5,
+  "training_or_tuning_performed": false,
+  "web_application_built": false
+}

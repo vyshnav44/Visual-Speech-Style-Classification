@@ -1,0 +1,32 @@
+{
+  "arms": [
+    "reference",
+    "enhanced"
+  ],
+  "batch_size": 8,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "checkpoint_selection": "minimum Portuguese validation log loss",
+  "epsilon": 1e-08,
+  "gradient_clip": 1.0,
+  "learning_rate": 0.001,
+  "loss": "recording BCE with logits, no additional class weights",
+  "max_epochs": 100,
+  "min_delta": 0.0001,
+  "normalization": "original saved training-only state + new training-only motion statistics after full extraction",
+  "optimizer": "AdamW",
+  "patience": 15,
+  "precision": "FP32; deterministic; TF32 disabled",
+  "sampling_seed": 1729,
+  "seeds": [
+    1729,
+    2718,
+    31415
+  ],
+  "selection_seed": 1729,
+  "updates_per_epoch": 20,
+  "weight_decay": 0.0001,
+  "window_selection": "fixed original four throughout training and validation"
+}

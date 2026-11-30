@@ -1,0 +1,16 @@
+{
+  "excluded": [
+    "_private_handover/",
+    "assets/imported/",
+    "historical .git/",
+    "raw media",
+    "landmarks",
+    "per-record predictions"
+  ],
+  "failures": [],
+  "limitations": "Pattern scan plus manual artifact review, not a legal clearance or proof that arbitrary future additions are safe",
+  "passed": true,
+  "public_bytes": 1191598,
+  "public_file_count": 183,
+  "scope": "Allowlisted source/text and aggregate figures only; ignored private assets are intentionally excluded"
+}

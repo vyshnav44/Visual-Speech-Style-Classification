@@ -1,0 +1,135 @@
+{
+  "scope": "Lightweight integration replay only; no model fitting or comparative experiment",
+  "checks": [
+    {
+      "cohort": "portuguese",
+      "family": "reference",
+      "seed": 1729,
+      "probability_absolute_difference": 4.6566128730773926e-09,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "portuguese",
+      "family": "reference",
+      "seed": 2718,
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "portuguese",
+      "family": "reference",
+      "seed": 31415,
+      "probability_absolute_difference": 5.960464477539063e-08,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "portuguese",
+      "family": "enhanced",
+      "seed": 1729,
+      "probability_absolute_difference": 5.960464477539063e-08,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "portuguese",
+      "family": "enhanced",
+      "seed": 2718,
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "portuguese",
+      "family": "enhanced",
+      "seed": 31415,
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "portuguese",
+      "check": "exact_original_tensor_and_normalization_parity",
+      "passed": true
+    },
+    {
+      "cohort": "hindi",
+      "family": "reference",
+      "seed": 1729,
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "hindi",
+      "family": "reference",
+      "seed": 2718,
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "hindi",
+      "family": "reference",
+      "seed": 31415,
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "hindi",
+      "family": "enhanced",
+      "seed": 1729,
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "hindi",
+      "family": "enhanced",
+      "seed": 2718,
+      "probability_absolute_difference": 2.7939677238464355e-09,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "hindi",
+      "family": "enhanced",
+      "seed": 31415,
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "cohort": "hindi",
+      "check": "exact_original_tensor_and_normalization_parity",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "historical_checks": [
+    {
+      "seed": 1729,
+      "family": "historical",
+      "probability_absolute_difference": 1.4901161193847656e-08,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "seed": 2718,
+      "family": "historical",
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    },
+    {
+      "seed": 31415,
+      "family": "historical",
+      "probability_absolute_difference": 0.0,
+      "label_match": true,
+      "passed": true
+    }
+  ]
+}

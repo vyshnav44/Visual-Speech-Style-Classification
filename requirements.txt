@@ -1,0 +1,3 @@
+# Scoring runtime. Exact archived environment observations are in requirements/.
+numpy>=1.26
+torch>=2.2

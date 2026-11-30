@@ -1,0 +1,898 @@
+[
+  {
+    "adaptation": "byte-identical",
+    "destination": "ccv2/models/historical.py",
+    "source": "stage8l_real_training_v1/model.py",
+    "source_sha256": "6e65037fb723a970cf1409a12ef7abf9d7d35cc9131014a4fe42c6754b0070ae",
+    "submission_sha256": "6e65037fb723a970cf1409a12ef7abf9d7d35cc9131014a4fe42c6754b0070ae"
+  },
+  {
+    "adaptation": "imports/paths/privacy only; see REPRODUCIBILITY.md; Final redundant blank line removed; Python AST unchanged",
+    "destination": "ccv2/models/motion.py",
+    "source": "stage11_high_frequency_motion_v1/model.py",
+    "source_sha256": "a4886c59417913b08286dbf9f5dced7233d3e97e7cdfba73af648630cd92c197",
+    "submission_sha256": "608bac9772135ff13d3292a09bd8291755166ff4c5e5ab28e6b45dd2d334b361"
+  },
+  {
+    "adaptation": "imports/paths/privacy only; see REPRODUCIBILITY.md",
+    "destination": "ccv2/features/motion.py",
+    "source": "stage11_high_frequency_motion_v1/motion.py",
+    "source_sha256": "750ef51b1bab99f71a57c428a3133f7e8aa0e45508743bcd2db857244869c8fb",
+    "submission_sha256": "b5a6f6e54ce4d66d7e294da055196c281a151ddb76331af878e449cfbfd52515"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "ccv2/selection.py",
+    "source": "stage8l_real_training_v1/data.py",
+    "source_sha256": "f9a7ffd19ac58f34a3a9d1f84a8f134a379dca5818edcd75653599e9914ad483",
+    "submission_sha256": "f9a7ffd19ac58f34a3a9d1f84a8f134a379dca5818edcd75653599e9914ad483"
+  },
+  {
+    "adaptation": "imports/paths/privacy only; see REPRODUCIBILITY.md",
+    "destination": "ccv2/features/eyes_v1.py",
+    "source": "scripts/extract_eye_features.py",
+    "source_sha256": "2b9b1ab9b65958feed239d0246e98a031da22e80a397a217cbe63a5e0bc0598f",
+    "submission_sha256": "4247b66f0c16fe4335412c95d20d5a7ac6cb917ecb47a5a97f5f46fbf4ed5131"
+  },
+  {
+    "adaptation": "imports/paths/privacy only; see REPRODUCIBILITY.md",
+    "destination": "ccv2/features/eyes_v2.py",
+    "source": "scripts/extract_eye_features_v2.py",
+    "source_sha256": "296a8acf5d301ad8b06952d7704a31ea27e74757f8f2956b7fe69075ac882a87",
+    "submission_sha256": "4d1fabfbd07f3e50d95c8e18612725cfb0703baacf3b343cfa5d8ee87b0ccad2"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "ccv2/features/geometry.py",
+    "source": "experiments/head_pose_v2_v1/geometry.py",
+    "source_sha256": "f94194e443a7a9991ec4113d612623e9886533d3928c5ead289739489754e848",
+    "submission_sha256": "f94194e443a7a9991ec4113d612623e9886533d3928c5ead289739489754e848"
+  },
+  {
+    "adaptation": "imports/paths/privacy only; see REPRODUCIBILITY.md",
+    "destination": "ccv2/features/solver.py",
+    "source": "experiments/head_pose_v2_v1/solver.py",
+    "source_sha256": "605ec0b4c40b1075cc811b864565b709982f9295599210744ad4e9825af1ef85",
+    "submission_sha256": "f85bae967b5c43ff8707ba5ae8f422b3a1e76c28ceab0081760de567ad1f654a"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "ccv2/features/crop.py",
+    "source": "stage8y_hindi_array_v1/crop_adapter.py",
+    "source_sha256": "36237c50f5265d76003337287cb46e66bf2cdb8f47688b6669143c7afe0db0c5",
+    "submission_sha256": "36237c50f5265d76003337287cb46e66bf2cdb8f47688b6669143c7afe0db0c5"
+  },
+  {
+    "adaptation": "replace unused recovery_common wildcard import and configure FFmpeg path",
+    "destination": "ccv2/features/decoder.py",
+    "source": "stage12_frozen_evaluation_v1/cpu_only_v1/recovery_rgb24_v1/decoder_rgb24.py",
+    "source_sha256": "6776c7f03190b2292bd37b0b4fa04fd4247b9dfcd2fd717790af458ffe1e4f0e",
+    "submission_sha256": "8cb8813890a259feba5d3d30a199070242ca261e2daec2fa5cc58dc971225a2a"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8l_real_training_v1/model.py",
+    "source": "stage8l_real_training_v1/model.py",
+    "source_sha256": "6e65037fb723a970cf1409a12ef7abf9d7d35cc9131014a4fe42c6754b0070ae",
+    "submission_sha256": "ba21edc05b3f76c36c4d0314549b9f09d8f9b56ccbdbefdef23cd1eee23b70aa"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8l_real_training_v1/data.py",
+    "source": "stage8l_real_training_v1/data.py",
+    "source_sha256": "f9a7ffd19ac58f34a3a9d1f84a8f134a379dca5818edcd75653599e9914ad483",
+    "submission_sha256": "8d913c5686309464e5166ec4c4a828dd0d05eb4f35f42f4d5d7e8930564f8ad8"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8l_real_training_v1/adapters.py",
+    "source": "stage8l_real_training_v1/adapters.py",
+    "source_sha256": "95669724aefc0b54f7d76bb42b0a3da497efd6b174161e9f4da0e74c04280509",
+    "submission_sha256": "60bdd802704d672c9bc0ebb53175e8d028ab23cd051368ab3f2b61e2f1db4789"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8l_real_training_v1/training.py",
+    "source": "stage8l_real_training_v1/training.py",
+    "source_sha256": "b90872914223f47132e1d9a9815462a1b9e2a9025a1a1d660fb35db22443e55a",
+    "submission_sha256": "d6da6238580a59f108ef34e44322ce755459d513f6f4cf19182cf43c46382581"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8l_real_training_v1/normalization.py",
+    "source": "stage8l_real_training_v1/normalization.py",
+    "source_sha256": "542f1dc4cf93808e19203edc9fb4e0109872503d68ed787b6fd4adca58cb5cca",
+    "submission_sha256": "2fa05933c546f3400f9582c44887740d3168d7f100df41b75503f68745c69db7"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8l_real_training_v1/metrics.py",
+    "source": "stage8l_real_training_v1/metrics.py",
+    "source_sha256": "313ed8a920af24192b40749c752aad4d832abba87e1a59b9372c43dbc2c0f7d5",
+    "submission_sha256": "4d247a052576f9df8b4c7e0161d42e0bae9fae6d3299b95763393498e0006f55"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8l_real_training_v1/ingest.py",
+    "source": "stage8l_real_training_v1/ingest.py",
+    "source_sha256": "14cc320dc1ae2612eccfc40411df897d889887c013bf42e94e5ea408590e4b92",
+    "submission_sha256": "062af3c9d1a15b02c99705f766c2bfa45b6804b1d88049845b74b5ae9f7287c1"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8l_real_training_v1/train_run.py",
+    "source": "stage8l_real_training_v1/train_run.py",
+    "source_sha256": "c1645274fa527052107604a4b0400def8f34bba34ed9d917c97950ef7934ad15",
+    "submission_sha256": "7d165fbc9df0580577a5c376ad9c51da74bf09c42cdd332c0429511a68e2e349"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8n_pooled_training_v1/shared.py",
+    "source": "stage8n_pooled_training_v1/shared.py",
+    "source_sha256": "6fc20df3e48477656abbda52384386fb9866bf1d1401ad34e6737493fc0893b6",
+    "submission_sha256": "d54d6008596ca25eaa11b3567fac33093bde1603cafbbb010fd7f48008ebd01b"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8n_pooled_training_v1/pooled_data.py",
+    "source": "stage8n_pooled_training_v1/pooled_data.py",
+    "source_sha256": "d9b58227dbb3e7d3e8d419a7b5066f84cd8e1738bac6fd9df64a32e9277c8e27",
+    "submission_sha256": "7bcadccc7745628d05b0c3aef0d2001a73298f201ffdd58ab9640dedc4c0f5a6"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8n_pooled_training_v1/pooled_normalization.py",
+    "source": "stage8n_pooled_training_v1/pooled_normalization.py",
+    "source_sha256": "c1f44819b9da435c908c4aca2cd23f8cb90f66a9a7b7b86193efefa8414c5579",
+    "submission_sha256": "d84b0d36f03d13136308dcf41127b6046e256eb217032a331122acbb7c246d14"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8n_pooled_training_v1/pooled_training.py",
+    "source": "stage8n_pooled_training_v1/pooled_training.py",
+    "source_sha256": "c2ce4e10bb5c2b6576a38e7a61457f50982b4d45ea6ded204d4fe4a707efe9b0",
+    "submission_sha256": "272ce0aee11116672149ea1899fc54bdb22b619304c8ddda1e214330214bfff0"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8n_pooled_training_v1/pooled_metrics.py",
+    "source": "stage8n_pooled_training_v1/pooled_metrics.py",
+    "source_sha256": "559418e475c13911fadcb0075c525205a0899b1876e97c5cf262076ac981fc64",
+    "submission_sha256": "e7aca4136005447a3ef11748f6de81db3e5773a6d486e25a3e8d0cd940ba8e5e"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage9c_hindi_final_analysis_v1/analyze.py",
+    "source": "stage9c_hindi_final_analysis_v1/analyze.py",
+    "source_sha256": "82dc011180a1c918975d7b249fcc4708325f062fb7ed58f0b04f9b0404e86ad8",
+    "submission_sha256": "37b76d700bc58bd304b20c700b83b295f38cb486d09933bbfabf150bad3e69f0"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10a_temporal_selection_v1/bindings.py",
+    "source": "stage10a_temporal_selection_v1/bindings.py",
+    "source_sha256": "dd68bcc1d1aaa0687bb5db52c298def972ee4eb4ff2fcd1b92469f778f20f725",
+    "submission_sha256": "e6f02560601f80865ce99f97ea1db67e9ab404e1f4edfb67ba92713d64c40a3c"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10a_temporal_selection_v1/selection.py",
+    "source": "stage10a_temporal_selection_v1/selection.py",
+    "source_sha256": "51a3a04f10631310ed435072a7742d006d40bd94aa40ec5f84f6151a75c383df",
+    "submission_sha256": "338f680cb119f0cf581bc60a13cb420fd62cf64a4cb514b1aa1ffc789e553c89"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10a_temporal_selection_v1/trainer.py",
+    "source": "stage10a_temporal_selection_v1/trainer.py",
+    "source_sha256": "f9a4bc083bebf8140b084bcebcdde116f7255a01425122797847ab3eb0e978d6",
+    "submission_sha256": "5fe1c2f1503787c48a8237b2f01588c0dffa3ea511b21ea8ff3029367ff2cbe6"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10a_temporal_selection_v1/train.py",
+    "source": "stage10a_temporal_selection_v1/train.py",
+    "source_sha256": "761ffd9239b1de52082047172ed4e14be49eb5fb27a741c39fa119efdae1563b",
+    "submission_sha256": "255d452650719f3daf8431e710dd947ce290306be3061f2c17fdde82b719c3f5"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10a_temporal_selection_v1/spread.py",
+    "source": "stage10a_temporal_selection_v1/spread.py",
+    "source_sha256": "70483b661cd4b2baf6915d8ab74699265ccbb79a1e869553f7a7c59172d41e40",
+    "submission_sha256": "79d7b11e67c74504b07ddebccea3699fd49b0103bb56a784869e4ed372d58581"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10a_temporal_selection_v1/compare.py",
+    "source": "stage10a_temporal_selection_v1/compare.py",
+    "source_sha256": "57440bda18236f94b42697dc235d09317980d70e2889ad3b077609b88729cf94",
+    "submission_sha256": "b6b2cd0ad5f4a611f8504e2d9dfa486ad14b7ce812d2e5ccafb8a5d2cd1db21d"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10b_temporal_replication_v1/campaign.py",
+    "source": "stage10b_temporal_replication_v1/campaign.py",
+    "source_sha256": "cfefee3aa1c91ecfded66f11a87336dc8a4d32ed664a457ff9c086ec6c775dd0",
+    "submission_sha256": "2449e670c16c305a7290a2d10a2c93f3be290c99e429d019a5b2d72839f45bdc"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10b_temporal_replication_v1/runner.py",
+    "source": "stage10b_temporal_replication_v1/runner.py",
+    "source_sha256": "160e4a71808ad0e2c39e1d0c66f71c6a0fa4ce00006c305243b8e7f4644dff4a",
+    "submission_sha256": "a7715f69f69735ee2bdc09d06ad711dec0d0d6fec527057bfc35d41069df4b82"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10b_temporal_replication_v1/report.py",
+    "source": "stage10b_temporal_replication_v1/report.py",
+    "source_sha256": "61cd8930e59f138234964b2bc8a21e20f2eb0059b3cf13a798c564942b39084a",
+    "submission_sha256": "3f299c1573ba6168bf53c283c40da96d0e25718a8f8210e5e388cd881f25e05e"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10c_four_vs_six_v1/campaign.py",
+    "source": "stage10c_four_vs_six_v1/campaign.py",
+    "source_sha256": "0f0d5d20e1f81da566e0d3cbb52955f2f3dc7b8b79262957c46352e0c45666f3",
+    "submission_sha256": "7be15768428dde1539b1b8422da02fdd99e512ab6f0c07a21fdcfcd16fc5b70b"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10c_four_vs_six_v1/runner.py",
+    "source": "stage10c_four_vs_six_v1/runner.py",
+    "source_sha256": "055347bae22ebcb89ab1e6c3e3c3b7f280473b1228e07b1516442588d0d59cd7",
+    "submission_sha256": "3e04f2366bc5436256bd978676a06780abd876686f90159602d753e513cbe3ed"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10c_four_vs_six_v1/summarize.py",
+    "source": "stage10c_four_vs_six_v1/summarize.py",
+    "source_sha256": "1d8f78ab97c8dad4a710ba5030440bcc5e774f66c329267dcd82a83c31ad008b",
+    "submission_sha256": "850c968162fd9bba52acaf0fefd2eb3d3ee19304779bede40d6e4874e4523a39"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10c_four_vs_six_v1/plot_curves.py",
+    "source": "stage10c_four_vs_six_v1/plot_curves.py",
+    "source_sha256": "dfa7d711ee895cbdd3f7dd354f9edb8eba82a86c0cb94122a9c768890a8c11db",
+    "submission_sha256": "20691766aa5cbdbe38cd0bdb6e51679d40a8e3ff91d7276efca8f6ee171e4bd0"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/common.py",
+    "source": "stage11_high_frequency_motion_v1/common.py",
+    "source_sha256": "e6fdf99202a435341d96dcb76a4809c3b3c17a84f300262d5be30962504d9e30",
+    "submission_sha256": "f42b94c7b68e207302aaf748814f54cbc106d39d5945a513adc0909ed5b88866"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/model.py",
+    "source": "stage11_high_frequency_motion_v1/model.py",
+    "source_sha256": "a4886c59417913b08286dbf9f5dced7233d3e97e7cdfba73af648630cd92c197",
+    "submission_sha256": "fb84366e380dbce7d043d3cc2ce6cbcf1936ac7c373766e3cfaa2284ea0aa7c0"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/dataset.py",
+    "source": "stage11_high_frequency_motion_v1/dataset.py",
+    "source_sha256": "078241ccabf02c8cfc965ac0efb7b5dd2d8095902ed1969ab3077ab22831091b",
+    "submission_sha256": "4283d174adf42d8962e2dafabc3bd8b34bdbe6541cf6573426274111bb6b5b6b"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/motion.py",
+    "source": "stage11_high_frequency_motion_v1/motion.py",
+    "source_sha256": "750ef51b1bab99f71a57c428a3133f7e8aa0e45508743bcd2db857244869c8fb",
+    "submission_sha256": "d0bf72fd7bb09800b9b1aee9bd5dc87b9630232488e87c7fe7e41993ae8c1996"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/extract.py",
+    "source": "stage11_high_frequency_motion_v1/extract.py",
+    "source_sha256": "7a0bbf7f4cab55588c58e075dc5c701604d5f656617f8273eeb27fe03c0b2dcb",
+    "submission_sha256": "5eb53f8acc9317f2dd409edb22ef79b04fa8ef093318ff5fd6a0111a1badcc82"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/train.py",
+    "source": "stage11_high_frequency_motion_v1/train.py",
+    "source_sha256": "56ae2f6cb959d79cf59d0c5ceb73d2a129f8e66100e17d7de5e8e03c6193bd4a",
+    "submission_sha256": "179e610f0598f61118e94f2136273efde68460cf127d867c0838145e0ce1ad6e"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/metrics.py",
+    "source": "stage11_high_frequency_motion_v1/metrics.py",
+    "source_sha256": "ef901a908ed9ff4f2505a76f3ce3cb2afeff73ee3dbc1ff1b4263a8d7dfc6d92",
+    "submission_sha256": "a10fa3530652cc8a0f8fcdfeaf8d40f4435aacd6052527b19cd27d0c8ce31455"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/preflight.py",
+    "source": "stage11_high_frequency_motion_v1/preflight.py",
+    "source_sha256": "1ffd3d65832863a6a9d06955e66ef28966f8cb15007c3964e590644bf52e5296",
+    "submission_sha256": "44a7f35411ae963f52b23532435a6489b87fc0509c0da074223be5306a08bb86"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/compare.py",
+    "source": "stage11_high_frequency_motion_v1/compare.py",
+    "source_sha256": "eb66dceebc2e48f6e94d0eaa89921bac439f38fd6349f16ca9f15a0ddde09375",
+    "submission_sha256": "24b36411a52543a4097a09c27685aafb385446830e05238cb9e5647b7fd04f4f"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage12_frozen_evaluation_v1/contracts12.py",
+    "source": "stage12_frozen_evaluation_v1/contracts12.py",
+    "source_sha256": "20c312f76911a42abe913f172e0dffa397227a65ca1125a23d41e671b8a01d53",
+    "submission_sha256": "cd01be50a68f9ce8636469f1d9081875215144f18443e9e29dcd8d073b5baf9d"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage12_frozen_evaluation_v1/runtime12.py",
+    "source": "stage12_frozen_evaluation_v1/runtime12.py",
+    "source_sha256": "17f7f99f0f99d44ee5b28f422a4bd0eded211e52cba58ee0f3a148b0a38dd06f",
+    "submission_sha256": "09be2e17cb9679e9da7ce76008d61d6e38ab3d8ff68244cd9bb7f05471a5b2d3"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage12_frozen_evaluation_v1/extract12.py",
+    "source": "stage12_frozen_evaluation_v1/extract12.py",
+    "source_sha256": "11e6ca8b603f2f854ee0904fd4da6de4bf67e298ceab8b7187b5fe0c9a8d686a",
+    "submission_sha256": "9b7f463485e6ec96982a529a6cfc7ad7a8da58b323e76368ac699c67ef6380a5"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage12_frozen_evaluation_v1/evaluate12.py",
+    "source": "stage12_frozen_evaluation_v1/evaluate12.py",
+    "source_sha256": "2b603fcd7e13f2dc359243fa0e9aea5dbb1841e8dd2d839c587e5e88b0761aff",
+    "submission_sha256": "508d3f548966fe75db90f0491813d2405c90e410c49e65f4210cb819ad45cda8"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage12_frozen_evaluation_v1/metrics12.py",
+    "source": "stage12_frozen_evaluation_v1/metrics12.py",
+    "source_sha256": "cda17cd570096f0ca4dd45ddc633a1d0777932ece8fe1c87149368e5f4ec3607",
+    "submission_sha256": "caf0037db0cba4d8dab00952e6b07f27d6374a076438860279c677faa237e34a"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage12_frozen_evaluation_v1/report12.py",
+    "source": "stage12_frozen_evaluation_v1/report12.py",
+    "source_sha256": "2a37d5456e88f2a2eaf969a67690f5eafa4858054c0403d01b3deafe8725398d",
+    "submission_sha256": "739b8c19ff3be4b89755843e97b3be10daebd2c2a6370f85f36e7f59e7302402"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "research/experiments/gru_training40_protocol_v1/model.py",
+    "source": "experiments/gru_training40_protocol_v1/model.py",
+    "source_sha256": "546968ea516332b0c52cf940bdef7f2c36980ee5df7c332339c5588ea5e37a12",
+    "submission_sha256": "546968ea516332b0c52cf940bdef7f2c36980ee5df7c332339c5588ea5e37a12"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/head_pose_v2_v1/geometry.py",
+    "source": "experiments/head_pose_v2_v1/geometry.py",
+    "source_sha256": "f94194e443a7a9991ec4113d612623e9886533d3928c5ead289739489754e848",
+    "submission_sha256": "587780785e4f5a502ceafd1a746af5e34ec55b25131822a7949c206ad9bacaeb"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/head_pose_v2_v1/solver.py",
+    "source": "experiments/head_pose_v2_v1/solver.py",
+    "source_sha256": "605ec0b4c40b1075cc811b864565b709982f9295599210744ad4e9825af1ef85",
+    "submission_sha256": "bed936cede0922a70271a303ff44e0c032b3a927775c2432b8b383b0d2c5def7"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/stage12_seed_summary.csv",
+    "source": "stage12_frozen_evaluation_v1/cpu_only_v1/recovery_rgb24_v1/EVALUATION_SEED_SUMMARY.csv",
+    "source_sha256": "372d4b908fb699af1a5c89f7dc0dd890b60c3e2073fe7cbaf4149382948b7526",
+    "submission_sha256": "876b10b4aede560297bed513588896af2cfb860a97528d1bc546863998c862b0"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/stage12_subject_uncertainty.csv",
+    "source": "stage12_frozen_evaluation_v1/cpu_only_v1/recovery_rgb24_v1/EVALUATION_SUBJECT_UNCERTAINTY.csv",
+    "source_sha256": "65c9cc8d827a7960534adaffa2a5c90472d0580885fa3af498cdf05fa8ef6b14",
+    "submission_sha256": "8da9339a47541b57d4febf830baa81fa9669955df03d20c6a80181b8056d0aee"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/stage12_paired_differences.csv",
+    "source": "stage12_frozen_evaluation_v1/cpu_only_v1/recovery_rgb24_v1/EVALUATION_PAIRED_DIFFERENCES.csv",
+    "source_sha256": "951dacb0b02a398e071ed60dbec39cde6198d819beb07cbd7e7f984702959117",
+    "submission_sha256": "a1b8bdd665a9303b8156d4bde8fda3a45126803c6c2a0625d3e693d25ce44f39"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/stage12_metrics.csv",
+    "source": "stage12_frozen_evaluation_v1/cpu_only_v1/recovery_rgb24_v1/EVALUATION_METRICS.csv",
+    "source_sha256": "96db4c2a1512f20c4eccf0124da679ecf7edf2417f249a98c2dc0ac0f35f2fcb",
+    "submission_sha256": "d08c5395bacfaa8bc443d8b6b4e37b081a31041b957c2d7f0d0151f6dc4b0fc2"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/stage11_validation_seed_summary.csv",
+    "source": "stage12_frozen_evaluation_v1/VALIDATION_SEED_SUMMARY.csv",
+    "source_sha256": "0437bf0e36d862dd6f614490fc9b2b5365eeb094b8d7b5f91461c9aa36dff240",
+    "submission_sha256": "73d9cf19d46fa2de93d3ab27c14d94b137a8fc508625ff6252677346347ec897"
+  },
+  {
+    "adaptation": "Aggregate metrics unchanged; scheduling identifiers/timings omitted; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/stage11_validation_metrics.csv",
+    "source": "stage11_high_frequency_motion_v1/final_analysis_v1/PER_SEED_METRICS.csv",
+    "source_sha256": "e03177b51785d89fec6ad90828f6a74c56581c941d50cc25075ba210ba28c9c3",
+    "submission_sha256": "e9c9526bfad21d8f50cc64990eafa7e458b6bb38d8d778e524bc3d5ff14aeb7f"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/historical_portuguese_summary.csv",
+    "source": "stage8q_portuguese_test_v1/model_mean_metrics_and_intervals.csv",
+    "source_sha256": "4f2f00346463987809dc78485cbc43fb8edd7f602d147474b4f43d6e4846ac48",
+    "submission_sha256": "6d3952bcf2580d77ecd59e81c4c01492b29d61e6cdff453453308aa207430842"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "docs/FEATURE_DEFINITIONS.md",
+    "source": "stage11_high_frequency_motion_v1/FEATURE_DEFINITIONS.md",
+    "source_sha256": "371a5a98f78b4ba3ef3633c584f3c3105ff25f79efcddf49d8a517087fd2af5d",
+    "submission_sha256": "371a5a98f78b4ba3ef3633c584f3c3105ff25f79efcddf49d8a517087fd2af5d"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/STAGE12_REPORT.md",
+    "source": "stage12_frozen_evaluation_v1/cpu_only_v1/recovery_rgb24_v1/EVALUATION_REPORT.md",
+    "source_sha256": "50f1250ebe2b5e28e9f5431792bc5f157d6d25b42052ca00ad86cfd58d9e3cfa",
+    "submission_sha256": "50f1250ebe2b5e28e9f5431792bc5f157d6d25b42052ca00ad86cfd58d9e3cfa"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/temporal/stage10c_four_vs_six_v1/three_seed_17588_verified_v1/additional_accuracy_statistics.csv",
+    "source": "stage10c_four_vs_six_v1/comparisons/three_seed_17588_verified_v1/additional_accuracy_statistics.csv",
+    "source_sha256": "64bd25b9c0cd3f9f2fc4d8c50e766d9121f8f5f2fe24cc230f72acdf94244ec2",
+    "submission_sha256": "63ff14eca2a0fc2b7b385e881ef24b55c99a64c3d0c732ddfd1b24ffacaae919"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/temporal/stage10c_four_vs_six_v1/three_seed_17588_verified_v1/paired_differences.csv",
+    "source": "stage10c_four_vs_six_v1/comparisons/three_seed_17588_verified_v1/paired_differences.csv",
+    "source_sha256": "62f884ccb890fbfd230a72d2b6749aae30340bb8802e2b7c02dd92ceb2a8148b",
+    "submission_sha256": "610b1ef4a85c6cb4c64ae14a98ab2cc39fed4fe322aa1e60dfe6f50271f0dc2f"
+  },
+  {
+    "adaptation": "byte-identical",
+    "destination": "results/temporal/stage10c_four_vs_six_v1/three_seed_17588_verified_v1/aggregate_statistics.csv",
+    "source": "stage10c_four_vs_six_v1/comparisons/three_seed_17588_verified_v1/aggregate_statistics.csv",
+    "source_sha256": "545050976a9048b0aef8f0e4fd2a38421a9becd8678b845e3fe2ae7b5dca027d",
+    "submission_sha256": "def6806e26254d1a93ff8a61ed37a11310c302d90e0d5205f64a5b278b042837"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8n_pooled_training_v1/pooled_controls.py",
+    "source": "stage8n_pooled_training_v1/pooled_controls.py",
+    "source_sha256": "8ca1c37e52a34b6d77bd99f1fad65450a50c29f748e46537d959d986bb27aea8",
+    "submission_sha256": "f2df2fb67df1d208d5acb7976e7e0da4cf1a078b33e89ece4775d39b904cf139"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8o_multilingual_run_v1/controller.py",
+    "source": "stage8o_multilingual_run_v1/controller.py",
+    "source_sha256": "e89b11068aa6015bfde1a5eb9977c6353efe06a8acc06d197455392e4e2a5ebb",
+    "submission_sha256": "1e1ea4b5c1d31d03028cda1e16e0aa5b6c9e2353f341df1fe34bdf927b7b910e"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8o_multilingual_run_v1/train.py",
+    "source": "stage8o_multilingual_run_v1/train.py",
+    "source_sha256": "4bd51db7b61178a9df8f6f0e5c0da1bfc09bbac8963a860e37c0fa808696931c",
+    "submission_sha256": "1d80e18886db6bf87788cff97c96a1a87b45d576a88b3e22317d7b83328bc641"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8o_multilingual_run_v1/preflight.py",
+    "source": "stage8o_multilingual_run_v1/preflight.py",
+    "source_sha256": "f3d76e3ae3c07ee52e50b36c0191175e0dbbd9b3f2aa6a29b24eaa8ec7b25cea",
+    "submission_sha256": "b4184f4b567c53819d61ad715481eed6ce32ff4f3d0c9577762898693305967c"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8p_replication_controls_v1/controller.py",
+    "source": "stage8p_replication_controls_v1/controller.py",
+    "source_sha256": "2ffe4defd43627aeb93a066c2523d6a83df8e4f6be0b75c28403e06b6cda3af9",
+    "submission_sha256": "660fe5f257f5c42c4a560857a0e2224e6748c097d8e76d7375ac48ba164016a5"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8p_replication_controls_v1/trainers.py",
+    "source": "stage8p_replication_controls_v1/trainers.py",
+    "source_sha256": "ce31c7e3722407109dfd1a8998af1d31bd4afb2838be60bdddc1d2105e1524a1",
+    "submission_sha256": "07245bdffc86f00513986d71f72bd6359e1f9f9769d2ef5f1477b34f82d6166a"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8p_replication_controls_v1/campaign.py",
+    "source": "stage8p_replication_controls_v1/campaign.py",
+    "source_sha256": "9daccbaec7aa84e7fa85e77ce0359f55b607d1ba457415dad8dd78824e08beff",
+    "submission_sha256": "33aca091b248a7a8117c7550cc7d7a3ed8441aaadb974a87af6bef1ab97c353e"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8p_replication_controls_v1/analyze.py",
+    "source": "stage8p_replication_controls_v1/analyze.py",
+    "source_sha256": "97c77c82a739c8be8028ea9d940d9aa4f8c27f2ec8cbf9e0b6f6312a7a0ed684",
+    "submission_sha256": "6e3808404fce33fcf69db5d7cff573403e1c26081f24582a701533ac642cfdaa"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8q_portuguese_test_v1/common.py",
+    "source": "stage8q_portuguese_test_v1/common.py",
+    "source_sha256": "78f162bde9c2acbbfb36bb36ae7d4d219a7f60503300b043aff5471bfb63635c",
+    "submission_sha256": "042810e705d1a69148a3c5ea68abb4b15651a8f3515d3afb3818ee7b2fd34bd5"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8q_portuguese_test_v1/evaluate.py",
+    "source": "stage8q_portuguese_test_v1/evaluate.py",
+    "source_sha256": "ab7e4a6005423e939ec34e61148c26df05c416f6c9ad0d4e414e73625a7bd29a",
+    "submission_sha256": "0959203cbabcebddd1f121a1e7bc5909e67ea505462385749c3e21bc00b4cd28"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8q_portuguese_test_v1/bootstrap_stats.py",
+    "source": "stage8q_portuguese_test_v1/bootstrap_stats.py",
+    "source_sha256": "6b3f8a62675b282e5282ba9c4716a99d5ffaa106a45baea1e2645516fb506f64",
+    "submission_sha256": "11dfbfb8ed3c8c672ba2f674c03fba9c42c9d81518693a88b9b10d8a2417d2b5"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8q_portuguese_test_v1/test_ingest.py",
+    "source": "stage8q_portuguese_test_v1/test_ingest.py",
+    "source_sha256": "789a7e712dcc30ab05c1de90afb998091fc829c939d4a20002d8a74ae13da52b",
+    "submission_sha256": "a472970abba7babd36a4aeb40349c624ff2c29636f344ca70cb78627038039b1"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage9b_hindi_frozen_inference_v1/runner.py",
+    "source": "stage9b_hindi_frozen_inference_v1/runner.py",
+    "source_sha256": "8c2585c985a640b94d0bc86fd7dce761af3a331c773629e6fc662ff658ead20a",
+    "submission_sha256": "258799da48155b33e82cdcfba65a049960f87213ea188cc161d7be8c281bcf99"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage11_high_frequency_motion_v1/verify_full.py",
+    "source": "stage11_high_frequency_motion_v1/verify_full.py",
+    "source_sha256": "006c4caa59133495275b381c51ad9e97e20cfcabf31519a9f97777c6d34cfb64",
+    "submission_sha256": "fe950db559d5eeaa453a5592be9a98de3b8a2272f29a5d41b3d77fee85687bd5"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/scripts/extract_eye_features.py",
+    "source": "scripts/extract_eye_features.py",
+    "source_sha256": "2b9b1ab9b65958feed239d0246e98a031da22e80a397a217cbe63a5e0bc0598f",
+    "submission_sha256": "5f2ead344d1e1052d13c3519a4bad94c39f542c2b392e9708f677bb719cdef49"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/scripts/extract_eye_features_v2.py",
+    "source": "scripts/extract_eye_features_v2.py",
+    "source_sha256": "296a8acf5d301ad8b06952d7704a31ea27e74757f8f2956b7fe69075ac882a87",
+    "submission_sha256": "d7bddbfa3717cd3e95fd55077745c33f3069c601c1149d18dd17405d4f7a8339"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/scripts/extract_temporal_features.py",
+    "source": "scripts/extract_temporal_features.py",
+    "source_sha256": "adcbd8bfa3074ba03f4336f18515fd4305d6881f08b6fd91da75d8ed3b16cd86",
+    "submission_sha256": "0b35239b910d0743221127df259a5e12bd738e451eaf448b9825142205ab24ca"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/scripts/extract_head_pose.py",
+    "source": "scripts/extract_head_pose.py",
+    "source_sha256": "7a1ddca25c12b6da8f88e0d322356a71406194b845bd3c47007eb0f56082c2b3",
+    "submission_sha256": "e3d2fe44827fbea52e9e6e15adab870b85c0cf7d436c82d40750a66c9058d6a3"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/scripts/validate_eye_features.py",
+    "source": "scripts/validate_eye_features.py",
+    "source_sha256": "44ed569993aaf845489c3582a47913a85445f626e7b5ba5611df31eacd9250f4",
+    "submission_sha256": "cacb6182574ddd80eb1d13aed399f311d438a20ad4ccdb18064463d482547008"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/scripts/validate_temporal_features.py",
+    "source": "scripts/validate_temporal_features.py",
+    "source_sha256": "eaf895785ad5833b4c1f63efc0f14266c643e449adbb1f32d7bc56d101721703",
+    "submission_sha256": "a1308d3f5410959a412008760e72f9a7ccad494eef5942f2fa6c4c6a431a5feb"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/scripts/validate_head_pose.py",
+    "source": "scripts/validate_head_pose.py",
+    "source_sha256": "d1279229e514f5e36359061337a09b1b85179478e3af5c407c47f97544f896a1",
+    "submission_sha256": "5c60b8b4354e88a09be06dccdcf18b5591f5de36e999cea3c5b789071bc69863"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/train_expand_4_v1/adapters.py",
+    "source": "experiments/train_expand_4_v1/adapters.py",
+    "source_sha256": "cd384c894b2fce6391807d406b7cf01d96b6c8173a94dc0407d07e8070ebeb5a",
+    "submission_sha256": "1b47ad32c577604f90ed77023a3addce2fa5de28b387a14441a667add5689060"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/train_expand_4_v1/batch_io.py",
+    "source": "experiments/train_expand_4_v1/batch_io.py",
+    "source_sha256": "df4645a40a33aafc6eb7122e2259ca467b0fdf1714b82ce002b74758bc7be972",
+    "submission_sha256": "5112075142ea360b0c34854aae41edb88a482c06897f56ca9b9dc5fd6cfd6f76"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/train_expand_4_v1/common.py",
+    "source": "experiments/train_expand_4_v1/common.py",
+    "source_sha256": "f9b1f69d71b06b705b1257808b51f9207234f2687b95d6c02414cd693dc04e5c",
+    "submission_sha256": "a990e9f64a46c3aeca7f2107812a63bf848f926bf9638c58e241d02b0d54d870"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/train_expand_4_v1/dataset.py",
+    "source": "experiments/train_expand_4_v1/dataset.py",
+    "source_sha256": "76c33a4f30f1a88374dfaad9ca8b94ba0c155085b357f74724595846c4ece2b5",
+    "submission_sha256": "371709ebb8121d7cc26046e6b8151d4d050c4ce61d8a413d3aa14e51e263fc76"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/train_expand_4_v1/validate_batch.py",
+    "source": "experiments/train_expand_4_v1/validate_batch.py",
+    "source_sha256": "58317ba68c5e24cc27827c156a7c498024514bda16e3952da71b191b0459a2b6",
+    "submission_sha256": "bf1ab67a4f8f4c4b6742fd18fff117a02151f76366f24446f6005e5b5c606c86"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/head_pose_v2_v1/comparison.py",
+    "source": "experiments/head_pose_v2_v1/comparison.py",
+    "source_sha256": "3ed2940c8d71dc4aa28cfc0ae7f12b711d54ce6306d3bdb350ecefeaa26128c8",
+    "submission_sha256": "e4413c72f63cf98ec83e7e6b819077a6275e442c65dbdd86cea5b44bf1fe2990"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/head_pose_v2_v1/pilot.py",
+    "source": "experiments/head_pose_v2_v1/pilot.py",
+    "source_sha256": "78ead741eaa4064177b8008f0a3d3741677918069393ed0cf0ffe84fad330913",
+    "submission_sha256": "67bc58efad9fb28f6fd096025fe5c7341ef8687b1ad3d52e036d76d8f0e2a534"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/head_pose_v2_v1/validate.py",
+    "source": "experiments/head_pose_v2_v1/validate.py",
+    "source_sha256": "c1d616469b53b643129be15605a16495b22ef4e48f1d45cec144862af05fd7cd",
+    "submission_sha256": "f707c272d3be5fdfaa5937a635330f7cd9d42f2651a272b452c582a7cd838266"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8g_portuguese_study_v1/portuguese_loader.py",
+    "source": "stage8g_portuguese_study_v1/portuguese_loader.py",
+    "source_sha256": "224ff2edfc7be51fa5607575b7e1d2720109a80177b6d64183c5b89a036cd539",
+    "submission_sha256": "db9287cc5f50eb07378c026104b38a45a3ffdb894a33d5666b695a0183a01800"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage10a_temporal_selection_v1/run.py",
+    "source": "stage10a_temporal_selection_v1/run.py",
+    "source_sha256": "756c5f7dac78a447ad1b4bcc2596389d973656be851f2450edf65dfa7c5d51c8",
+    "submission_sha256": "6e1eb0b1a23621bd5a22ce22608524031e96bf92b2fc4b4df4623b9a674450f8"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8n_pooled_training_v1/verify.py",
+    "source": "stage8n_pooled_training_v1/verify.py",
+    "source_sha256": "a972e12b6c4dbf38207d415ee5878d0a79eaee6ba151c91212abf00a861b8549",
+    "submission_sha256": "cbf17c5ff15ba0809539a28bb73c96b7d38aff56656246c7e114d5203d3c8daa"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8m_multilingual_v1/indonesian_inventory.py",
+    "source": "stage8m_multilingual_v1/indonesian_inventory.py",
+    "source_sha256": "35fa802802c7591fcf39e52d70ffeb9edbe21c60adbe06af8eb656641411d969",
+    "submission_sha256": "9befbeac03d00f2b2ccdfb6fc922bcb469534be39a49a138ec3c7b250f51e08d"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/training40_masked_loader_v1/__init__.py",
+    "source": "experiments/training40_masked_loader_v1/__init__.py",
+    "source_sha256": "2a9cb0b99a603c769901415d013c720cecdf0e325c49336c7fcf9c777008e695",
+    "submission_sha256": "90156bf636fc62df3e7ee83468878de42e237eaa1a5db48e3e3f0305084d1ac6"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/training40_masked_loader_v1/core.py",
+    "source": "experiments/training40_masked_loader_v1/core.py",
+    "source_sha256": "8dfbe5df9fd074bcb809e2a898453d82767a442031a4ac6329ca89e2367247c7",
+    "submission_sha256": "35653b0ce0b6f7a954e83abdcae6e56917aa098dc6a6471b6937e8fc7164f9d8"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/experiments/training40_masked_loader_v1/saved.py",
+    "source": "experiments/training40_masked_loader_v1/saved.py",
+    "source_sha256": "ae42d3c307ad0d6d406a8b1080e0a8c9a937d3dc0e2922a6ceb1d5f76306baad",
+    "submission_sha256": "386c343fe6ebf75f35cf90cca5b217d8fce418f7ca9cb7a6278988675b494e53"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage9a_hindi_ingestion_bridge_v1/bridge.py",
+    "source": "stage9a_hindi_ingestion_bridge_v1/bridge.py",
+    "source_sha256": "6c3fab94717682b04936e060b375c258b7ae7d28bbef0f9caa1b7101c9240c62",
+    "submission_sha256": "134a5822d02cf722744b8e1257a7bc1faa3c546481ea5adaacb6afeae4a94af5"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage9a_hindi_ingestion_bridge_v1/bridge_contract.py",
+    "source": "stage9a_hindi_ingestion_bridge_v1/bridge_contract.py",
+    "source_sha256": "74c8216b28e88e4bfd755bf57dab4180a123db673808dd9dc70e8282c6bfb503",
+    "submission_sha256": "0d0f0eef71bc8f481d6a5c2ba69d88726f10b998165ce90ccc11447799b57961"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8v_hindi_zero_shot_v1/inference.py",
+    "source": "stage8v_hindi_zero_shot_v1/inference.py",
+    "source_sha256": "488f51062ce36ba5b177e7e91f247a9e471d94b80d0ecf24e4202ff89dac959c",
+    "submission_sha256": "20717ce503fcc4f48429177860868f979ef25088177b05d140fb1006443d22a9"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8v_hindi_zero_shot_v1/bootstrap_stats.py",
+    "source": "stage8v_hindi_zero_shot_v1/bootstrap_stats.py",
+    "source_sha256": "bf88beea315d9ea75f5f0375df1831686296584cc156bf4c5893ea2be651c270",
+    "submission_sha256": "5ee4a8a1deb98e9ae935ade887a9f03e9b70aa5e0d573fad689349e0dc20af85"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8v_hindi_zero_shot_v1/eval_common.py",
+    "source": "stage8v_hindi_zero_shot_v1/eval_common.py",
+    "source_sha256": "a73c0c0f8aed757b56d20b83c2a44c4a717cb1b30265cd604d108dbfca0431cf",
+    "submission_sha256": "efbf8b3df80ec7c76d3f7271b9323c818f3275cd182b35381a09cd1f4a3df4ba"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8v_hindi_zero_shot_v1/contracts.py",
+    "source": "stage8v_hindi_zero_shot_v1/contracts.py",
+    "source_sha256": "4e52f1bf9f982f1a94277bc149c80fa0612fdbcdc08a6b05ebc6189be842f3fb",
+    "submission_sha256": "4d5efc11b4c645556961e05dc2d6e93ae73d16f7648f5c6260530edb310bec7a"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8v_hindi_zero_shot_v1/hindi_ingest.py",
+    "source": "stage8v_hindi_zero_shot_v1/hindi_ingest.py",
+    "source_sha256": "4a79323ebbdf566b33784a5e465d8eaaec9cb153da99577c0f474cf7eef8a8ca",
+    "submission_sha256": "cd649fce3e6d9741d6364ee146d4e1ec7998b0b235d7321ab53ef96975e8942a"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage8v_hindi_zero_shot_v1/hindi_loader.py",
+    "source": "stage8v_hindi_zero_shot_v1/hindi_loader.py",
+    "source_sha256": "f90558fbe28dc0f31e115097460864a38946951ce28d71fbb1a2a417e33f318c",
+    "submission_sha256": "010ba61ebdea98078bb33b6b480882317c5b5d80f83453a86ebd367a59020147"
+  },
+  {
+    "adaptation": "AST path configuration, formatting, literal identifier redaction; historical integrity gates retained",
+    "destination": "research/stage12_frozen_evaluation_v1/preflight12.py",
+    "source": "stage12_frozen_evaluation_v1/preflight12.py",
+    "source_sha256": "660d1a956a88664a30dd1a203e026f0ac5da6e58d2c4141a6a84aaf026b42b9c",
+    "submission_sha256": "fdf789fcc98443e1327ba443afd40fc101469f74b462a5b15b45a04925c3092c"
+  },
+  {
+    "adaptation": "Extract unchanged GLOBAL_FLAGS, flags, boolean and eye_valid definitions; no identities",
+    "destination": "ccv2/features/base_mask.py",
+    "source": "stage8g_portuguese_study_v1/portuguese_loader.py",
+    "source_sha256": "224ff2edfc7be51fa5607575b7e1d2720109a80177b6d64183c5b89a036cd539",
+    "submission_sha256": "aea7eeb757275bc0b9af6181f7c7797bf1fea5d37fa5ee1e629a59cea8859681"
+  },
+  {
+    "adaptation": "Extract unchanged observations body; imports configured",
+    "destination": "ccv2/features/native.py",
+    "source": "stage11_high_frequency_motion_v1/extract.py",
+    "source_sha256": "7a0bbf7f4cab55588c58e075dc5c701604d5f656617f8273eeb27fe03c0b2dcb",
+    "submission_sha256": "f6b791362c2557999c968fb6363da269dffdc69b1f7e62389e98baedb67d54ca"
+  },
+  {
+    "adaptation": "Extract hindi_observations; replace crop module import routing only",
+    "destination": "ccv2/features/hindi_native.py",
+    "source": "stage12_frozen_evaluation_v1/extract12.py",
+    "source_sha256": "11e6ca8b603f2f854ee0904fd4da6de4bf67e298ceab8b7187b5fe0c9a8d686a",
+    "submission_sha256": "5805b9d604eb021d7767bf5ee68f0a062cc858fe28b6b5b60a7c9ff57c01d0b2"
+  },
+  {
+    "adaptation": "AST path configuration, formatting and pilot identifier redaction",
+    "destination": "research/experiments/pilot_sequence_loader_v1/loader.py",
+    "source": "experiments/pilot_sequence_loader_v1/loader.py",
+    "source_sha256": "95bf67eb66daaca3493b832886a8c4c888868f2c9f947f359fdebade9c039217",
+    "submission_sha256": "a6b86cd5ad4bbae397296335f0f4f7caab364db77c2711f18aabc390d68adf6b"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/historical_seed1729.csv",
+    "source": "stage8o_multilingual_run_v1/runs/transformer_seed1729_13747/curves.csv",
+    "source_sha256": "b8e16e8c242fa8741280aa113fe0eedae65bf94d753d38e36a76a4c6d3135db4",
+    "submission_sha256": "0c21b976cff42d5db0880413a215bc55f0c8a9777dd3e0ae9db3a5b72c7b479b"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/historical_seed2718.csv",
+    "source": "stage8p_replication_controls_v1/runs/transformer_seed2718/curves.csv",
+    "source_sha256": "da2d2aecf30947990ac5c088221328e971ac80826867f2b75e9934112a833350",
+    "submission_sha256": "b1c662b53190c04944a21cd0f6f0651aad2da2d1165517d20fcedc7ecac4cd46"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/historical_seed31415.csv",
+    "source": "stage8p_replication_controls_v1/runs/transformer_seed31415/curves.csv",
+    "source_sha256": "34cb2e00f0fa5d0e2351cdb1e678202b5715da23e408f9ab2c8cfdf79f411982",
+    "submission_sha256": "8a2bdba3e673671d3315b3413d1e6ae6bf18b96aadded4d553c5205ab25c153b"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/gru_seed1729.csv",
+    "source": "stage8p_replication_controls_v1/runs/gru_seed1729/curves.csv",
+    "source_sha256": "343eb01d187efabd4a75de568363ed7682591efa470354a4809512aabf051341",
+    "submission_sha256": "08adcb0a6a6afbcc04e5c4dea804df392a7ef1a21c44dc83db01bef0275f89a9"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/gru_seed2718.csv",
+    "source": "stage8p_replication_controls_v1/runs/gru_seed2718/curves.csv",
+    "source_sha256": "1248fe4109f3abf4d50dc71e055fb19a60a27a0636b01eeaa7afa2a75b9280fe",
+    "submission_sha256": "fc956040524634b9f33264822df092af8bc53b6cd3a19694afd9da4d01fb617a"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/gru_seed31415.csv",
+    "source": "stage8p_replication_controls_v1/runs/gru_seed31415/curves.csv",
+    "source_sha256": "d035d37a406a32338f7a1ff2d031e969d26f09af9ffaff1c929b443edb46ec6d",
+    "submission_sha256": "7293eaee04bb1f7ac69bb14a969fe7ad01e916cb5d669bc06083cad39412b626"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/reference_seed1729.csv",
+    "source": "stage11_high_frequency_motion_v1/runs/reference_seed1729/curves.csv",
+    "source_sha256": "e258e562e1a845d6fe738c6d0cac64f48dbb499b3d637e1d4832e605e11f5ae8",
+    "submission_sha256": "1c151d042c46f824bc8679213d5a645be9b8741e6406e23967ef0a9c5b8a0409"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/reference_seed2718.csv",
+    "source": "stage11_high_frequency_motion_v1/runs/reference_seed2718/curves.csv",
+    "source_sha256": "47e76dc4009f66b1f94f3ff6d8c16981b13ff340b12099ad620a44f0e73bf285",
+    "submission_sha256": "606f11dd1c87900ddb62574fd4ed9496fb4d094abc60e12da5ba359895d89f1e"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/reference_seed31415.csv",
+    "source": "stage11_high_frequency_motion_v1/runs/reference_seed31415/curves.csv",
+    "source_sha256": "dfa4f587028c9e391a9dc122b51c976c759cd1c8ed194d74ec8a5510ceae1762",
+    "submission_sha256": "babb80434cc7419af2bb430895c3e110d5dc9d7193dfb98038f4173a2102da84"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/enhanced_seed1729.csv",
+    "source": "stage11_high_frequency_motion_v1/runs/enhanced_seed1729/curves.csv",
+    "source_sha256": "7fd53a05548430e289a583ad572a97000a5a4832e2c3c14adb1353ee3f82c13e",
+    "submission_sha256": "0f31378a23df830b1c4a8e2f2eaebe630b9f9439b6183a089e04c630c87ca8b3"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/enhanced_seed2718.csv",
+    "source": "stage11_high_frequency_motion_v1/runs/enhanced_seed2718/curves.csv",
+    "source_sha256": "a077b1952dfb88afada1a7c264152c37f4446d2dcdc0cc29a69ba7600ba16dfe",
+    "submission_sha256": "975e9a60c07476bb929a7807b0d3c483ed047c09c00d49eec889111e68e7b1b4"
+  },
+  {
+    "adaptation": "Copied aggregate data; CSV line endings normalized to LF; every parsed field unchanged",
+    "destination": "results/training/enhanced_seed31415.csv",
+    "source": "stage11_high_frequency_motion_v1/runs/enhanced_seed31415/curves.csv",
+    "source_sha256": "3b04995df2326fa0c7e91e96730d6c50639237f848e22684563d2ed25fe116e2",
+    "submission_sha256": "ad6606383c35ca19bff7768169854b84aa627af96b49fecd8faa0179d944c260"
+  }
+]

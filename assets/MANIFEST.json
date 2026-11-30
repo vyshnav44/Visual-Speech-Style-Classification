@@ -1,0 +1,145 @@
+{
+  "files": {
+    "enhanced_seed1729.pt": {
+      "bytes": 432467,
+      "sha256": "e530a718fad8c6c7aa54804b0b1a42dec833b41f3ff4f191be6c6adc8f9b49db"
+    },
+    "enhanced_seed2718.pt": {
+      "bytes": 432467,
+      "sha256": "a86d096c50c1ffe74702b16ebcc4060925c63c03a3cea6bb730a3eb1def24ed9"
+    },
+    "enhanced_seed31415.pt": {
+      "bytes": 432517,
+      "sha256": "d998c0f4afb3876dbc89f27566f2b1a442ecbde36f0d9e5bd78699f1835f4a55"
+    },
+    "face_landmarker.task": {
+      "bytes": 3758596,
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+    },
+    "historical_normalizer.json": {
+      "bytes": 659,
+      "sha256": "0da4e93fab17c1aea4d438c5d8e78cbdbaad392e3be2ee5c2390be45d50d877d"
+    },
+    "historical_seed1729.pt": {
+      "bytes": 424375,
+      "sha256": "b0aec1a31e9359b3095f7942580f74ee8c1077f5bf1963c4520a74fef1fefbe3"
+    },
+    "historical_seed2718.pt": {
+      "bytes": 424375,
+      "sha256": "0de0170d15a07680d677403bbce22f74bb313b8abb443cabce277d4d8da2cc29"
+    },
+    "historical_seed31415.pt": {
+      "bytes": 424425,
+      "sha256": "35fe5f56606106e2bcdfff83deabfb3ffd479c1ea283dcb8588861dcd7901d0f"
+    },
+    "motion_normalizer.json": {
+      "bytes": 1193,
+      "sha256": "574964410c63d7d097febec8fc600238bbf1cc37690aebedeb27728cf9c03f12"
+    },
+    "original_normalizer.json": {
+      "bytes": 659,
+      "sha256": "0da4e93fab17c1aea4d438c5d8e78cbdbaad392e3be2ee5c2390be45d50d877d"
+    },
+    "reference_seed1729.pt": {
+      "bytes": 424325,
+      "sha256": "a6a85daef8c2be66f42df5e8c553141612f5056c50a7b020b69e9895a8489de0"
+    },
+    "reference_seed2718.pt": {
+      "bytes": 424325,
+      "sha256": "7bce7aa28f09f0891a3ace76e450a8374b0ab3cf871a50d7acf35cd5bf5571e1"
+    },
+    "reference_seed31415.pt": {
+      "bytes": 424375,
+      "sha256": "ca4ba2150d856b6be55081fac903dcd921e6aae83603c7a97f176086ead4640b"
+    }
+  },
+  "models": {
+    "enhanced_seed1729": {
+      "channels": 51,
+      "normalizer": "original_normalizer.json",
+      "parameters": 104065,
+      "selected_epoch": 18,
+      "source_checkpoint": "stage12_frozen_evaluation_v1/frozen/enhanced_seed1729.pt",
+      "source_checkpoint_sha256": "5eeeaffd28dda6792119fe0f9d6b68bb3776c02854afde86827ef9c8990e9102",
+      "weights": "enhanced_seed1729.pt"
+    },
+    "enhanced_seed2718": {
+      "channels": 51,
+      "normalizer": "original_normalizer.json",
+      "parameters": 104065,
+      "selected_epoch": 40,
+      "source_checkpoint": "stage12_frozen_evaluation_v1/frozen/enhanced_seed2718.pt",
+      "source_checkpoint_sha256": "ae2e79f96088ae958931a83c6a66ab9841c6e1923a5b0812da13b277745371e7",
+      "weights": "enhanced_seed2718.pt"
+    },
+    "enhanced_seed31415": {
+      "channels": 51,
+      "normalizer": "original_normalizer.json",
+      "parameters": 104065,
+      "selected_epoch": 15,
+      "source_checkpoint": "stage12_frozen_evaluation_v1/frozen/enhanced_seed31415.pt",
+      "source_checkpoint_sha256": "f69d09852294ca03505dc35d176ce0689ed01907bc17dd27853e328fb84f771b",
+      "weights": "enhanced_seed31415.pt"
+    },
+    "historical_seed1729": {
+      "channels": 19,
+      "normalizer": "historical_normalizer.json",
+      "parameters": 102017,
+      "selected_epoch": 26,
+      "source_checkpoint": "stage8o_multilingual_run_v1/runs/transformer_seed1729_13747/best.pt",
+      "source_checkpoint_sha256": "44ab3274562082c5621ae747bccb52524fcce5d4c517d0bdb068e5a62b001ff6",
+      "weights": "historical_seed1729.pt"
+    },
+    "historical_seed2718": {
+      "channels": 19,
+      "normalizer": "historical_normalizer.json",
+      "parameters": 102017,
+      "selected_epoch": 33,
+      "source_checkpoint": "stage8p_replication_controls_v1/runs/transformer_seed2718/best.pt",
+      "source_checkpoint_sha256": "b80f10ab1f0df1a854bb6e8b01ab6c8e60d61631564e22ec702b6b1d32abcadc",
+      "weights": "historical_seed2718.pt"
+    },
+    "historical_seed31415": {
+      "channels": 19,
+      "normalizer": "historical_normalizer.json",
+      "parameters": 102017,
+      "selected_epoch": 9,
+      "source_checkpoint": "stage8p_replication_controls_v1/runs/transformer_seed31415/best.pt",
+      "source_checkpoint_sha256": "3cbbfe2e19eb23d6bd60b0b3d5ab5a524160f2258ec93ae3d69df3a1a43d6a9b",
+      "weights": "historical_seed31415.pt"
+    },
+    "reference_seed1729": {
+      "channels": 19,
+      "normalizer": "original_normalizer.json",
+      "parameters": 102017,
+      "selected_epoch": 18,
+      "source_checkpoint": "stage12_frozen_evaluation_v1/frozen/reference_seed1729.pt",
+      "source_checkpoint_sha256": "ceceb8d1ddf71632f0fb2e82a5c956624c9be6f8fdd50ef041697dff7d518ad0",
+      "weights": "reference_seed1729.pt"
+    },
+    "reference_seed2718": {
+      "channels": 19,
+      "normalizer": "original_normalizer.json",
+      "parameters": 102017,
+      "selected_epoch": 14,
+      "source_checkpoint": "stage12_frozen_evaluation_v1/frozen/reference_seed2718.pt",
+      "source_checkpoint_sha256": "278cb39cb1d4795d333050fabf46c20ec3898c257e4f42649278d56b7e13983f",
+      "weights": "reference_seed2718.pt"
+    },
+    "reference_seed31415": {
+      "channels": 19,
+      "normalizer": "original_normalizer.json",
+      "parameters": 102017,
+      "selected_epoch": 11,
+      "source_checkpoint": "stage12_frozen_evaluation_v1/frozen/reference_seed31415.pt",
+      "source_checkpoint_sha256": "95dab25f3ac8f1fc8c0e61b9609348e4b801d519c8badf4f1838f8272015302b",
+      "weights": "reference_seed31415.pt"
+    }
+  },
+  "release_status": "WITHHELD_PENDING_OWNER_PERMISSION_REVIEW",
+  "seeds": [
+    1729,
+    2718,
+    31415
+  ]
+}

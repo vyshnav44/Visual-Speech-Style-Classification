@@ -1,0 +1,9 @@
+{
+  "archive_verification_basis": "Existing verified backup plus unchanged source selection hashes; archive left read-only.",
+  "full_archive_rehashed": false,
+  "original_and_backup_writes_performed": false,
+  "passed": true,
+  "selected_checkpoint_hashes_unchanged": true,
+  "selected_source_hashes_unchanged": true,
+  "source_file_set_sizes_mtimes_unchanged": true
+}

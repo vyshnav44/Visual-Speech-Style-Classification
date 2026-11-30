@@ -1,0 +1,682 @@
+{
+  "duration": {
+    "accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9662921348314607,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.989247311827957,
+      "mean": 0.989247311827957,
+      "minimum": 0.989247311827957,
+      "sample_sd": 0.0
+    },
+    "auroc": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 1.0,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "sample_sd": 0.0
+    },
+    "balanced_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9512195121951219,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9852941176470589,
+      "mean": 0.9852941176470589,
+      "minimum": 0.9852941176470589,
+      "sample_sd": 0.0
+    },
+    "both_recordings_correct": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9696969696969697,
+      "mean": 0.9696969696969697,
+      "minimum": 0.9696969696969697,
+      "sample_sd": 0.0
+    },
+    "coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8333333333333334,
+        "low": 0.7083333333333334,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.775,
+      "mean": 0.775,
+      "minimum": 0.775,
+      "sample_sd": 0.0
+    },
+    "coverage_adjusted_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8249999999999998,
+        "low": 0.6999999999999998,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.7666666666666667,
+      "mean": 0.7666666666666667,
+      "minimum": 0.7666666666666667,
+      "sample_sd": 0.0
+    },
+    "coverage_adjusted_nonscripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9499999999999998,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9833333333333333,
+      "mean": 0.9833333333333333,
+      "minimum": 0.9833333333333333,
+      "sample_sd": 0.0
+    },
+    "coverage_adjusted_scripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6666666666666666,
+        "low": 0.4166666666666667,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.55,
+      "mean": 0.55,
+      "minimum": 0.55,
+      "sample_sd": 0.0
+    },
+    "log_loss": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.23336686412924038,
+        "low": 0.17991295850416272,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.20699860494594616,
+      "mean": 0.20699860494594616,
+      "minimum": 0.20699860494594616,
+      "sample_sd": 0.0
+    },
+    "nonscripted_coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9499999999999998,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9833333333333333,
+      "mean": 0.9833333333333333,
+      "minimum": 0.9833333333333333,
+      "sample_sd": 0.0
+    },
+    "nonscripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 1.0,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "sample_sd": 0.0
+    },
+    "scripted_coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6833333333333332,
+        "low": 0.43333333333333335,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5666666666666667,
+      "mean": 0.5666666666666667,
+      "minimum": 0.5666666666666667,
+      "sample_sd": 0.0
+    },
+    "scripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9024390243902439,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9705882352941176,
+      "mean": 0.9705882352941176,
+      "minimum": 0.9705882352941176,
+      "sample_sd": 0.0
+    },
+    "subject_mean_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.975,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9916666666666667,
+      "mean": 0.9916666666666667,
+      "minimum": 0.9916666666666667,
+      "sample_sd": 0.0
+    }
+  },
+  "gru": {
+    "accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8644717261904762,
+        "low": 0.7347670250896057,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.8172043010752689,
+      "mean": 0.8028673835125448,
+      "minimum": 0.7849462365591398,
+      "sample_sd": 0.01642500249088118
+    },
+    "auroc": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.9633753724989357,
+        "low": 0.8616768547544409,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.922233300099701,
+      "mean": 0.9164174144233965,
+      "minimum": 0.9062811565304087,
+      "sample_sd": 0.00881004728601636
+    },
+    "balanced_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8898305084745762,
+        "low": 0.7888781077402712,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.847457627118644,
+      "mean": 0.8404785643070788,
+      "minimum": 0.8305084745762712,
+      "sample_sd": 0.00886160958854992
+    },
+    "both_recordings_correct": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8125,
+        "low": 0.5555555555555555,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.696969696969697,
+      "mean": 0.6868686868686869,
+      "minimum": 0.6666666666666666,
+      "sample_sd": 0.01749546270271598
+    },
+    "coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8333333333333334,
+        "low": 0.7083333333333334,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.775,
+      "mean": 0.775,
+      "minimum": 0.775,
+      "sample_sd": 0.0
+    },
+    "coverage_adjusted_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6972222222222223,
+        "low": 0.5416666666666666,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.6333333333333333,
+      "mean": 0.6222222222222222,
+      "minimum": 0.6083333333333333,
+      "sample_sd": 0.012729376930432905
+    },
+    "coverage_adjusted_nonscripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.7888888888888889,
+        "low": 0.5833333333333334,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.7333333333333333,
+      "mean": 0.688888888888889,
+      "minimum": 0.65,
+      "sample_sd": 0.04194352464039301
+    },
+    "coverage_adjusted_scripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6777777777777777,
+        "low": 0.4277777777777778,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5666666666666667,
+      "mean": 0.5555555555555555,
+      "minimum": 0.5333333333333333,
+      "sample_sd": 0.01924500897298752
+    },
+    "log_loss": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.5807304918100421,
+        "low": 0.33679780704725837,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5251351043982714,
+      "mean": 0.45211018069373,
+      "minimum": 0.3834088551083573,
+      "sample_sd": 0.07096197967904205
+    },
+    "nonscripted_coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9499999999999998,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9833333333333333,
+      "mean": 0.9833333333333333,
+      "minimum": 0.9833333333333333,
+      "sample_sd": 0.0
+    },
+    "nonscripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.7966101694915254,
+        "low": 0.5988700564971752,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.7457627118644068,
+      "mean": 0.7005649717514123,
+      "minimum": 0.6610169491525424,
+      "sample_sd": 0.04265443183768785
+    },
+    "scripted_coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6833333333333332,
+        "low": 0.43333333333333335,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5666666666666667,
+      "mean": 0.5666666666666667,
+      "minimum": 0.5666666666666667,
+      "sample_sd": 0.0
+    },
+    "scripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9509803921568628,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 1.0,
+      "mean": 0.9803921568627452,
+      "minimum": 0.9411764705882353,
+      "sample_sd": 0.03396178054056623
+    },
+    "subject_mean_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8556249999999991,
+        "low": 0.6972222222222223,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.8,
+      "mean": 0.7805555555555556,
+      "minimum": 0.7583333333333333,
+      "sample_sd": 0.02097176232019656
+    }
+  },
+  "missingness": {
+    "accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6518518518518519,
+        "low": 0.4701754385964912,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5806451612903226,
+      "mean": 0.5591397849462366,
+      "minimum": 0.5161290322580645,
+      "sample_sd": 0.037248404463846856
+    },
+    "auroc": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6479538539553752,
+        "low": 0.43532920900041056,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5854935194416749,
+      "mean": 0.5411266201395812,
+      "minimum": 0.5089730807577268,
+      "sample_sd": 0.03969532723762264
+    },
+    "balanced_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6416666666666666,
+        "low": 0.4507634576514709,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5635593220338984,
+      "mean": 0.5445330674642739,
+      "minimum": 0.5064805583250249,
+      "sample_sd": 0.03295443959232912
+    },
+    "both_recordings_correct": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.3666666666666667,
+        "low": 0.09375,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.24242424242424243,
+      "mean": 0.22222222222222224,
+      "minimum": 0.18181818181818182,
+      "sample_sd": 0.03499092540543187
+    },
+    "coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8333333333333334,
+        "low": 0.7083333333333334,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.775,
+      "mean": 0.775,
+      "minimum": 0.775,
+      "sample_sd": 0.0
+    },
+    "coverage_adjusted_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.5055555555555556,
+        "low": 0.3611111111111111,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.45,
+      "mean": 0.43333333333333335,
+      "minimum": 0.4,
+      "sample_sd": 0.028867513459481284
+    },
+    "coverage_adjusted_nonscripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.7055555555555556,
+        "low": 0.47222222222222227,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.6166666666666667,
+      "mean": 0.5888888888888889,
+      "minimum": 0.5333333333333333,
+      "sample_sd": 0.048112522432468836
+    },
+    "coverage_adjusted_scripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.39444444444444443,
+        "low": 0.16666666666666666,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.2833333333333333,
+      "mean": 0.27777777777777773,
+      "minimum": 0.26666666666666666,
+      "sample_sd": 0.00962250448649376
+    },
+    "log_loss": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.7640947017314169,
+        "low": 0.625957753474886,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.7096939212934265,
+      "mean": 0.6971641917931674,
+      "minimum": 0.6721168692429494,
+      "sample_sd": 0.02169161847406377
+    },
+    "nonscripted_coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9499999999999998,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9833333333333333,
+      "mean": 0.9833333333333333,
+      "minimum": 0.9833333333333333,
+      "sample_sd": 0.0
+    },
+    "nonscripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.7166666666666667,
+        "low": 0.4827586206896552,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.6271186440677966,
+      "mean": 0.5988700564971752,
+      "minimum": 0.5423728813559322,
+      "sample_sd": 0.04892798891437506
+    },
+    "scripted_coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6833333333333332,
+        "low": 0.43333333333333335,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5666666666666667,
+      "mean": 0.5666666666666667,
+      "minimum": 0.5666666666666667,
+      "sample_sd": 0.0
+    },
+    "scripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6666666666666666,
+        "low": 0.32323232323232326,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5,
+      "mean": 0.4901960784313726,
+      "minimum": 0.47058823529411764,
+      "sample_sd": 0.016980890270283114
+    },
+    "subject_mean_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6805555555555555,
+        "low": 0.48055555555555557,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.6,
+      "mean": 0.5805555555555556,
+      "minimum": 0.5416666666666666,
+      "sample_sd": 0.03367876570272818
+    }
+  },
+  "transformer": {
+    "accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8876404494382023,
+        "low": 0.7482249802994484,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.8602150537634409,
+      "mean": 0.8207885304659498,
+      "minimum": 0.7849462365591398,
+      "sample_sd": 0.03776219983101342
+    },
+    "auroc": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.9695289097875305,
+        "low": 0.8889881406830559,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9441674975074775,
+      "mean": 0.9338650714523098,
+      "minimum": 0.9282153539381854,
+      "sample_sd": 0.008936078205216831
+    },
+    "balanced_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.9069849015682349,
+        "low": 0.7882137857353375,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.8835992023928215,
+      "mean": 0.8504486540378863,
+      "minimum": 0.8242771684945165,
+      "sample_sd": 0.03027055359179517
+    },
+    "both_recordings_correct": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8641975308641975,
+        "low": 0.6021505376344086,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.8181818181818182,
+      "mean": 0.7373737373737375,
+      "minimum": 0.6666666666666666,
+      "sample_sd": 0.07626095389162378
+    },
+    "coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8333333333333334,
+        "low": 0.7083333333333334,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.775,
+      "mean": 0.775,
+      "minimum": 0.775,
+      "sample_sd": 0.0
+    },
+    "coverage_adjusted_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.7138888888888889,
+        "low": 0.5527777777777778,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.6666666666666666,
+      "mean": 0.6361111111111111,
+      "minimum": 0.6083333333333333,
+      "sample_sd": 0.029265704869035392
+    },
+    "coverage_adjusted_nonscripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8277777777777778,
+        "low": 0.6277777777777778,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.7833333333333333,
+      "mean": 0.7277777777777777,
+      "minimum": 0.6666666666666666,
+      "sample_sd": 0.058531409738070785
+    },
+    "coverage_adjusted_scripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6666666666666666,
+        "low": 0.4166666666666667,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.55,
+      "mean": 0.5444444444444445,
+      "minimum": 0.5333333333333333,
+      "sample_sd": 0.009622504486493794
+    },
+    "log_loss": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6026072211550757,
+        "low": 0.3082144979863595,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.504613348364202,
+      "mean": 0.44584570984170835,
+      "minimum": 0.37026162066435553,
+      "sample_sd": 0.0687363909690777
+    },
+    "nonscripted_coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9499999999999998,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9833333333333333,
+      "mean": 0.9833333333333333,
+      "minimum": 0.9833333333333333,
+      "sample_sd": 0.0
+    },
+    "nonscripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.836226459510357,
+        "low": 0.6384180790960452,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.7966101694915254,
+      "mean": 0.7401129943502824,
+      "minimum": 0.6779661016949152,
+      "sample_sd": 0.05952346753024147
+    },
+    "scripted_coverage": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.6833333333333332,
+        "low": 0.43333333333333335,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.5666666666666667,
+      "mean": 0.5666666666666667,
+      "minimum": 0.5666666666666667,
+      "sample_sd": 0.0
+    },
+    "scripted_recall": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 1.0,
+        "low": 0.9,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.9705882352941176,
+      "mean": 0.9607843137254902,
+      "minimum": 0.9411764705882353,
+      "sample_sd": 0.016980890270283114
+    },
+    "subject_mean_accuracy": {
+      "fixed_three_seed_mean_subject_ci": {
+        "high": 0.8777777777777778,
+        "low": 0.7194444444444444,
+        "undefined_resamples": 0,
+        "valid_resamples": 10000
+      },
+      "maximum": 0.8416666666666667,
+      "mean": 0.8027777777777779,
+      "minimum": 0.7666666666666667,
+      "sample_sd": 0.0375770812735241
+    }
+  }
+}

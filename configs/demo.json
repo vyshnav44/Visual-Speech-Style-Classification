@@ -1,0 +1,11 @@
+{
+  "family": "enhanced",
+  "justification": "Seed 1729 is the first predeclared development seed; fixed for demonstration, independent of held-out ranking.",
+  "minimum_complete_frames": 20,
+  "preprocessing": "native_full_frame",
+  "seed": 1729,
+  "selection_seed": 1729,
+  "threshold": 0.5,
+  "window_seconds": 5,
+  "windows": 4
+}
