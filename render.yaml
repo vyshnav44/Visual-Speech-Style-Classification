@@ -1,0 +1,15 @@
+# Render Blueprint: free public web service built from the Dockerfile.
+# Render dashboard -> New -> Blueprint -> pick this repo and the web-interface branch.
+services:
+  - type: web
+    name: speech-style-classifier
+    runtime: docker
+    plan: free
+    branch: web-interface
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/status
+    envVars:
+      - key: HF_MODEL_REPO
+        value: hardiknanda1/ccv2-runtime-assets
+      - key: HF_TOKEN
+        sync: false  # Render asks for this value: a Hugging Face read token

@@ -1,0 +1,2 @@
+# Upload page (install into the scoring environment).
+flask>=3.0
