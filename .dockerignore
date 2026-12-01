@@ -1,0 +1,10 @@
+*
+!Dockerfile
+!pyproject.toml
+!requirements/
+!assets/MANIFEST.json
+!configs/
+!ccv2/
+!tools/
+!web/
+**/__pycache__

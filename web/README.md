@@ -50,3 +50,8 @@ consent screen or HTTPS; add those before exposing it to other people.
 ```
 
 These stub out the model, so they run without the private assets.
+
+## Public hosting
+
+See `deploy/DEPLOY.md` to publish this page as a free public Hugging Face Space
+using the `Dockerfile` in the repository root.
