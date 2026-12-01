@@ -16,7 +16,7 @@ python3.11 -m venv .venv-video
 
 For an exact-environment attempt on compatible Linux, install the corresponding `*-observed.txt` instead. GPU-specific packages in the scoring observation need not be installed for CPU inference. Do not substitute alternate face assets or retrain when a version is unavailable; record the environment difference and recheck integration.
 
-Install FFmpeg and ffprobe using your OS package manager. On Debian/Ubuntu, MediaPipe may also need `libegl1` and `libgles2`; on Rocky/RHEL the corresponding runtime packages are `libglvnd-egl` and `libglvnd-gles`. A headless OpenCV package alone does not supply these MediaPipe shared libraries. System package installation is the developer's environment setup step. An absent `libGLESv2.so.2` was encountered during preparation; verification supplied the library in temporary storage without altering existing environments.
+Install FFmpeg and ffprobe using your OS package manager. On Debian/Ubuntu, MediaPipe may also need `libegl1` and `libgles2`; on Rocky/RHEL the corresponding runtime packages are `libglvnd-egl` and `libglvnd-gles`. A headless OpenCV package alone does not supply these MediaPipe shared libraries. System package installation is the developer's environment setup step. An absent `libGLESv2.so.2` was encountered during preparation; verification supplied the library in temporary storage without altering existing environment.
 
 ```bash
 ffmpeg -version
