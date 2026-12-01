@@ -2,7 +2,7 @@
 
 Visual-only classification of **scripted versus nonscripted speech** from facial movement in Casual Conversations v2 (CCv2). The research implementation includes an implemented GRU baseline, a Hierarchical Temporal Transformer, and an enhanced Transformer with high-frequency motion features. Audio and transcripts are not classifier inputs.
 
-Research is complete. This repository supplies research source, aggregate evidence and an offline video inference interface for a separately developed webcam application. It contains no frontend, backend server, API service, recorder or deployment.
+Research is complete. This repository supplies research source, aggregate evidence and an offline video inference interface for a separately developed webcam application. Apart from the minimal upload page in `web/`, it contains no frontend, API service, recorder or deployment.
 
 | Experiment | Cohort | Reference / historical BA | Enhanced BA |
 |---|---|---:|---:|
@@ -25,6 +25,8 @@ Start with [installation](INSTALLATION.md), [asset permissions and retrieval](DA
   --subject-key demo-person --recording-key demo-take-001 \
   --extract-python .venv-video/bin/python
 ```
+
+A minimal upload web page for videos up to 120 seconds is in [`web/`](web/README.md).
 
 The default demonstration configuration is enhanced seed **1729**, fixed because it is the first predeclared development seed. It is not a best-held-out-seed choice. Probability is the model's scripted-class score, not calibrated certainty. A clip needs four eligible five-second windows; failed eligibility produces an explicit abstention.
 

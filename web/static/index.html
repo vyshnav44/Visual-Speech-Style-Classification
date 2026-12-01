@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speech Style Classifier</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 560px; margin: 40px auto; padding: 0 16px; color: #111; background: #fff; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #666; font-size: 14px; }
+  form { margin: 24px 0; }
+  input[type=file] { display: block; margin-bottom: 12px; max-width: 100%; }
+  button { font: inherit; padding: 6px 14px; }
+  #status { min-height: 24px; }
+  #result { border-top: 1px solid #ddd; padding-top: 16px; }
+  #label { font-size: 22px; font-weight: 600; }
+  .error { color: #b00020; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #eee; background: #111; }
+    .muted { color: #999; }
+    #result { border-color: #333; }
+    .error { color: #ff6b6b; }
+  }
+</style>
+</head>
+<body>
+  <h1>Scripted vs. non-scripted speech</h1>
+  <p class="muted">Upload a video of one person speaking (up to 120 seconds). The model looks only at head pose and eye movement. Audio is not used.</p>
+
+  <form id="form">
+    <input type="file" id="file" name="video" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,.mp4,.mov,.webm,.mkv" required>
+    <button type="submit" id="submit">Analyze</button>
+  </form>
+
+  <p id="status"></p>
+
+  <div id="result" hidden>
+    <p id="label"></p>
+    <p id="detail"></p>
+  </div>
+
+  <p class="muted">Tips: face the camera, keep both eyes visible, use steady lighting. At least 20 seconds of clear face video is needed; 30–60 seconds works best. The score is a raw model output, not a calibrated probability.</p>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
